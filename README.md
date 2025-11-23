@@ -15,8 +15,3 @@
 ## 🚀 איך להשתמש
 1. העתיקו את המחלקה `Helpers/WindowExtensions.cs` לפרויקט שלכם.
 2. קראו לפונקציה `window.SetLayoutDirection(true)` בקוד האתחול של החלון.
-
-## 🔧 טכנולוגיות
-* C#
-* WinUI 3 (Windows App SDK)
-* Win32 P/Invoke
