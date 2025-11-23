@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinUI3.RtlHelper (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinUI3.RtlHelper (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
